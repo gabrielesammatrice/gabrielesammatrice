@@ -2,7 +2,7 @@
 
 **Full-Stack & AI Developer**
 
-Sviluppo applicazioni web e agenti AI con Claude Code, dall'analisi delle esigenze ai test. Sono co-fondatore di uno studio che realizza siti per imprese locali e sto sviluppando Tavolio, un gestionale per ristoranti in Next.js, TypeScript e PostgreSQL. Alla formazione tecnica unisco quella in economia aziendale, che uso per tradurre i processi delle imprese in software.
+Sviluppo applicazioni web e agenti AI con Claude Code, dall'analisi delle esigenze ai test. Realizzo in proprio siti per attività locali e lavoro soprattutto su automazioni AI per le imprese, come Tavolio, un gestionale per ristoranti in Next.js, TypeScript e PostgreSQL. Alla formazione tecnica unisco quella in economia aziendale, che uso per tradurre i processi delle imprese in software.
 
 ## Progetti
 
