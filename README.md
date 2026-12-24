@@ -2,6 +2,8 @@
 
 **Full-Stack & AI Developer**
 
+Portfolio: [gabrielesammatrice.github.io](https://gabrielesammatrice.github.io)
+
 Sviluppo applicazioni web e agenti AI con Claude Code, dall'analisi delle esigenze ai test. Realizzo in proprio siti per attività locali e lavoro soprattutto su automazioni AI per le imprese, come Tavolio, un gestionale per ristoranti in Next.js, TypeScript e PostgreSQL. Alla formazione tecnica unisco quella in economia aziendale, che uso per tradurre i processi delle imprese in software.
 
 ## Progetti
