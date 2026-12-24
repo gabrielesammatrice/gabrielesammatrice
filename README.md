@@ -18,7 +18,7 @@ Sviluppato e messo online su Cloudflare, con migrazione dal vecchio hosting.
 Sviluppato in due. Risponde in italiano, fornisce i prezzi, verifica la disponibilità e registra l'appuntamento. Sulle domande mediche rimanda al terapista.
 
 **[Feathered Fury](https://github.com/GabriGua/Feathered-Fury)**, videogioco 2D. Unity, C#.
-Ho contribuito al gioco di Gabriele Guastella, lavorando soprattutto su logica e meccaniche.
+Realizzato insieme a Gabriele Guastella: ho lavorato soprattutto su logica e meccaniche.
 
 ## Competenze
 
