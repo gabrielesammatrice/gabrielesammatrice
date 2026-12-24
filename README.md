@@ -4,7 +4,7 @@
 
 Portfolio: [gabrielesammatrice.github.io](https://gabrielesammatrice.github.io)
 
-Sviluppo applicazioni web e agenti AI con Claude Code, dall'analisi delle esigenze ai test. Realizzo in proprio siti per attività locali e lavoro soprattutto su automazioni AI per le imprese, come Tavolio, un gestionale per ristoranti in Next.js, TypeScript e PostgreSQL. Alla formazione tecnica unisco quella in economia aziendale, che uso per tradurre i processi delle imprese in software.
+Sviluppo applicazioni web e agenti AI con Claude Code, dall'analisi delle esigenze ai test. Realizzo in proprio siti per attività locali e lavoro soprattutto su automazioni AI per le imprese: un agente vocale che fissa appuntamenti e Tavolio, un gestionale per ristoranti con funzioni AI in progetto. Alla formazione tecnica unisco quella in economia aziendale, che uso per tradurre i processi delle imprese in software.
 
 ## Progetti
 
@@ -18,12 +18,12 @@ Sviluppato e messo online su Cloudflare, con migrazione dal vecchio hosting.
 Sviluppato in due. Risponde in italiano, fornisce i prezzi, verifica la disponibilità e registra l'appuntamento. Sulle domande mediche rimanda al terapista.
 
 **[Feathered Fury](https://github.com/GabriGua/Feathered-Fury)**, videogioco 2D. Unity, C#.
-Sviluppato in due, con responsabilità soprattutto su logica e meccaniche.
+Ho contribuito al gioco di Gabriele Guastella, lavorando soprattutto su logica e meccaniche.
 
 ## Competenze
 
 - **Sviluppo con AI**: Claude Code, creazione di skill, coordinamento di più agenti, prompt engineering
 - **Web, con Claude Code**: TypeScript, JavaScript, Next.js, React, PostgreSQL, Supabase, Cloudflare, Playwright
-- **Programmazione**: C, C# con Unity, basi di Python, C++, HTML e CSS
+- **Programmazione**: C, C++, HTML, CSS, Python, C# con Unity
 
 Il codice di Tavolio e dei siti dei clienti è in repository privati.
