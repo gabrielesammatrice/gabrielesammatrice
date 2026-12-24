@@ -1,6 +1,8 @@
 # Gabriele Sammatrice
 
-Studente di Ingegneria Informatica al Politecnico di Torino e co-fondatore di uno studio che progetta e vende siti e automazioni AI alle imprese locali. Sviluppo con Claude Code. La mia formazione unisce economia aziendale e informatica: parto dal problema dell'azienda e arrivo al software che lo risolve.
+**Full-Stack & AI Developer**
+
+Sviluppo applicazioni web e agenti AI con Claude Code, dall'analisi delle esigenze ai test. Sono co-fondatore di uno studio che realizza siti per imprese locali e sto sviluppando Tavolio, un gestionale per ristoranti in Next.js, TypeScript e PostgreSQL. Alla formazione tecnica unisco quella in economia aziendale, che uso per tradurre i processi delle imprese in software.
 
 ## Progetti
 
@@ -8,18 +10,18 @@ Studente di Ingegneria Informatica al Politecnico di Torino e co-fondatore di un
 Prodotto proprio, sviluppato in due. Demo funzionante, disponibile per una presentazione dal vivo.
 
 **[Aldente](https://aldentequadrilatero.com)**, sito bilingue di una trattoria di Torino. HTML, CSS, JavaScript, GSAP.
-Progettato, sviluppato e messo online su Cloudflare, con migrazione dal vecchio hosting.
+Sviluppato e messo online su Cloudflare, con migrazione dal vecchio hosting.
 
-**Agente vocale per studi di fisioterapia**. Vapi, Google Calendar.
-Risponde in italiano, fornisce i prezzi, verifica la disponibilità e registra l'appuntamento. Sulle domande mediche rimanda al terapista.
+**Agente vocale per studi di fisioterapia**, demo. Vapi, Google Calendar.
+Sviluppato in due. Risponde in italiano, fornisce i prezzi, verifica la disponibilità e registra l'appuntamento. Sulle domande mediche rimanda al terapista.
 
 **[Feathered Fury](https://github.com/GabriGua/Feathered-Fury)**, videogioco 2D. Unity, C#.
-Sviluppato in coppia. Responsabilità principale: logica e meccaniche di gioco.
+Sviluppato in due, con responsabilità soprattutto su logica e meccaniche.
 
 ## Competenze
 
-- **AI**: Claude Code, creazione di skill, sistemi multi-agente, agenti vocali
-- **Web**: TypeScript, JavaScript, Next.js, React, PostgreSQL, Supabase, Cloudflare, Playwright
-- **Programmazione**: C, C# (Unity), basi di Python e C++
+- **Sviluppo con AI**: Claude Code, creazione di skill, coordinamento di più agenti, prompt engineering
+- **Web, con Claude Code**: TypeScript, JavaScript, Next.js, React, PostgreSQL, Supabase, Cloudflare, Playwright
+- **Programmazione**: C, C# con Unity, basi di Python, C++, HTML e CSS
 
 Il codice di Tavolio e dei siti dei clienti è in repository privati.
